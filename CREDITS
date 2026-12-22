@@ -1,0 +1,22 @@
+# Credits & Acknowledgments
+
+**GAIA** builds on top of the hard work of upstream open-source developers and community testers. Full credit goes to the original authors and contributors below:
+
+## Core Upstream Projects
+- **VODKA (v0.8.1)** — Created by **skuza** ([github.com/skuza-oss/vodka](https://github.com/skuza-oss/vodka) | mirror: [git.gtahub.st/skuza/vodka](https://git.gtahub.st/skuza/vodka)), licensed under **GPL-3.0-or-later**.
+- **gimzzy-larp** — Created and maintained by **GIMZZY**, licensed under **GPL-3.0**.
+- **larp (Original Base)** — Created by **CNF**, the foundational compatibility layer that upstream forks build upon (**GPL-3.0**).
+
+## Upstream Fixes & Components
+- **Darner (TrustNo1)** — NVIDIA Streamline Frame Generation integration (**GPL-3.0**).
+- **DelusionFix ([DelusionalWizard/DelusionFix](https://github.com/DelusionalWizard/DelusionFix))** — Range-allocator lock and `v_interp_p2_f16` fixes (**GPL-3.0-or-later**).
+- **LarpCity & Community Contributors** — Upstream pull requests, stability fixes, and shader research.
+
+## GAIA Pre-Beta
+- **Project Maintainer:** ALOY
+- **Community Testers:** Everyone in the GAIA Fluxer server testing v0.2 on **4 GB RTX 3050 laptops** and reporting bugs/benchmarks.
+
+---
+
+## License Notice
+Both **VODKA** and **gimzzy-larp** (and the underlying **larp** codebase) are distributed under the **GNU General Public License v3.0 (GPL-3.0 / GPL-3.0-or-later)**. All upstream copyright notices and license terms remain in effect.
